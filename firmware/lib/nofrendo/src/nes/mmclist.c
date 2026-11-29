@@ -55,12 +55,16 @@ extern mapintf_t map64_intf;
 extern mapintf_t map65_intf;
 extern mapintf_t map66_intf;
 extern mapintf_t map70_intf;
+extern mapintf_t map73_intf;
 extern mapintf_t map75_intf;
 extern mapintf_t map78_intf;
 extern mapintf_t map79_intf;
 extern mapintf_t map85_intf;
+extern mapintf_t map87_intf;
+extern mapintf_t map93_intf;
 extern mapintf_t map94_intf;
 extern mapintf_t map99_intf;
+extern mapintf_t map206_intf;
 extern mapintf_t map231_intf;
 
 /* implemented mapper interfaces */
@@ -93,12 +97,16 @@ mapintf_t *mappers[] =
         &map65_intf,
         &map66_intf,
         &map70_intf,
+        &map73_intf,
         &map75_intf,
         &map78_intf,
         &map79_intf,
         &map85_intf,
+        &map87_intf,
+        &map93_intf,
         &map94_intf,
         &map99_intf,
+        &map206_intf,
         &map231_intf,
         NULL};
 
